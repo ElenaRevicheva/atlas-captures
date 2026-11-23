@@ -12831,3 +12831,259 @@ ATLAS CONCEPT DONE · wrote data/concepts.json[geo_aeo_tech_seo_makers]
 
   → producer_brief written for Atuona (image_prompt + scene + caption)
 ATLAS CONCEPT DONE · wrote data/concepts.json[whatsapp_ai_agents]
+[main 04d9c54] snapshot 2026-11-16
+ 2 files changed, 349 insertions(+)
+To https://github.com/ElenaRevicheva/atlas-captures.git
+   26ffccc..04d9c54  HEAD -> main
+backup pushed
+=== 2026-11-16T14:29:40Z : done ===
+=== 2026-11-23T14:00:01Z UTC | 2026-11-23 Panama : start ===
+ATLAS CAPTURE · snapshot_date=2026-11-23 (Panama) · 8 verticals (ai_augmented_product_building, ai_automation, ai_film_making_studios, ai_marketing_studios, ai_video_generation, fractional_cto, geo_aeo_tech_seo_makers, whatsapp_ai_agents) · 0 rows already today
+[bd-adlib] "ai augmented product building" US: 0 live, on-topic ads of 6 rows in 131 s
+[bd-browser] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=ai%20augmented%20product%20building&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+[bd] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=ai%20augmented%20product%20building&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+  [ai_augmented_product_building] meta "ai augmented product building" attempt 1/1 — no usable HTML
+  [ai_augmented_product_building] no HTML for meta "ai augmented product building" after 1 attempts
+  [ai_augmented_product_building] google: 0 search ads
+  [ai_augmented_product_building] found=0 written=0 dupes=0
+[bd-adlib] "ai automation agency" US: 24 live, on-topic ads of 30 rows in 192 s
+  [ai_automation] meta-adlib: 24 ads for "ai automation agency"
+  [ai_automation] google: 0 search ads
+  [ai_automation] found=24 written=9 dupes=15
+[bd-adlib] "ai film making studios" US: 9 live, on-topic ads of 30 rows in 111 s
+  [ai_film_making_studios] meta-adlib: 9 ads for "ai film making studios"
+  [ai_film_making_studios] google: 0 search ads
+  [ai_film_making_studios] found=9 written=5 dupes=4
+[bd-adlib] "ai marketing studios" US: 21 live, on-topic ads of 30 rows in 101 s
+  [ai_marketing_studios] meta-adlib: 21 ads for "ai marketing studios"
+  [ai_marketing_studios] google: 0 search ads
+  [ai_marketing_studios] found=21 written=8 dupes=13
+[bd-adlib] "ai video generation" US: 27 live, on-topic ads of 31 rows in 112 s
+  [ai_video_generation] meta-adlib: 27 ads for "ai video generation"
+  [ai_video_generation] google: 0 search ads
+  [ai_video_generation] found=27 written=19 dupes=8
+[bd-adlib] "fractional cto" US: 19 live, on-topic ads of 28 rows in 55 s
+  [fractional_cto] meta-adlib: 19 ads for "fractional cto"
+  [fractional_cto] google: 0 search ads
+  [fractional_cto] found=19 written=12 dupes=7
+[bd-adlib] "AI SEO" US: 29 live, on-topic ads of 32 rows in 101 s
+  [geo_aeo_tech_seo_makers] meta-adlib: 29 ads for "AI SEO"
+[bd-adlib] "compare GEO/AEO/Tech SEO makers" US: 0 live, on-topic ads of 1 rows in 293 s
+[bd-browser] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=compare%20GEO%2FAEO%2FTech%20SEO%20makers&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+[bd] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=compare%20GEO%2FAEO%2FTech%20SEO%20makers&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+  [geo_aeo_tech_seo_makers] meta "compare GEO/AEO/Tech SEO makers" attempt 1/1 — no usable HTML
+  [geo_aeo_tech_seo_makers] no HTML for meta "compare GEO/AEO/Tech SEO makers" after 1 attempts
+  [geo_aeo_tech_seo_makers] google: 0 search ads
+  [geo_aeo_tech_seo_makers] found=29 written=19 dupes=10
+[bd-adlib] "whatsapp ai agents" US: 0 live, on-topic ads of 31 rows in 162 s
+[bd-browser] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=whatsapp%20ai%20agents&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+[bd] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=whatsapp%20ai%20agents&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+  [whatsapp_ai_agents] meta "whatsapp ai agents" attempt 1/1 — no usable HTML
+  [whatsapp_ai_agents] no HTML for meta "whatsapp ai agents" after 1 attempts
+  [whatsapp_ai_agents] google: 0 search ads
+  [whatsapp_ai_agents] found=0 written=0 dupes=0
+RETRY PASS · 2 vertical(s) wrote 0 today: ai_augmented_product_building, whatsapp_ai_agents
+[bd-adlib] "ai augmented product building" US: 0 live, on-topic ads of 6 rows (collected < 24 h ago)
+[bd-browser] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=ai%20augmented%20product%20building&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+[bd] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=ai%20augmented%20product%20building&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+  [ai_augmented_product_building] meta "ai augmented product building" attempt 1/1 — no usable HTML
+  [ai_augmented_product_building] no HTML for meta "ai augmented product building" after 1 attempts
+  [ai_augmented_product_building] google: 0 search ads
+  [ai_augmented_product_building] retry found=0 written=0 dupes=0
+[bd-adlib] "whatsapp ai agents" US: 0 live, on-topic ads of 31 rows (collected < 24 h ago)
+[bd-browser] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=whatsapp%20ai%20agents&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+[bd] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=whatsapp%20ai%20agents&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+  [whatsapp_ai_agents] meta "whatsapp ai agents" attempt 1/1 — no usable HTML
+  [whatsapp_ai_agents] no HTML for meta "whatsapp ai agents" after 1 attempts
+  [whatsapp_ai_agents] google: 0 search ads
+  [whatsapp_ai_agents] retry found=0 written=0 dupes=0
+ATLAS CAPTURE DONE · found=129 written=72 dupes=57 · jsonl=3894 rows (3387KB) · /home/ubuntu/whitespace/data/captures.jsonl
+(node:2169292) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[llm] Gemini embeddings quota exhausted (429): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai
+[llm] OpenAI embeddings quota exhausted (429): {
+    "error": {
+        "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+        "
+[llm] OpenAI embeddings quota exhausted — failing over to Gemini
+[classify] embeddings unavailable — lexical prototype-overlap fallback
+ATLAS CLASSIFY DONE · 3894 ads → 1283 angle/day cells · version=v1-lexical
+  dates: 2026-06-25, 2026-06-26, 2026-06-27, 2026-06-28, 2026-06-29, 2026-06-30, 2026-07-01, 2026-07-02, 2026-07-03, 2026-07-04, 2026-07-05, 2026-07-09, 2026-07-10, 2026-07-11, 2026-07-12, 2026-07-13, 2026-07-14, 2026-07-15, 2026-07-16, 2026-07-17, 2026-07-20, 2026-07-27, 2026-08-03, 2026-08-10, 2026-08-17, 2026-08-24, 2026-08-31, 2026-09-07, 2026-09-14, 2026-09-28, 2026-10-05, 2026-10-12, 2026-10-19, 2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23
+  angle distribution: pain_point:1627 transformation:728 fear_loss:547 curiosity_gap:322 novelty:250 social_proof:232 authority:110 urgency_scarcity:78
+  sqlite: /home/ubuntu/whitespace/data/radar.sqlite
+
+══════ ATLAS DAILY BRIEF · 2026-11-23 ══════
+
+  AI_AUGMENTED_PRODUCT_BUILDING
+    MOVE → ⚪ STABLE authority  (0/100, observed)
+      why: saturation 100% (1 advertisers) · 0 new in 7d
+
+  AI_AUTOMATION
+    MOVE → ⚪ STABLE fear_loss  (30/100, observed)
+      why: saturation 25% (1 advertisers) · 0 new in 7d
+
+  AI_FILM_MAKING_STUDIOS
+    MOVE → 🟡 WATCH curiosity_gap  (60/100, launch_proxy)
+      why: saturation 50% (1 advertisers) · 1 launched ≤30d (100% of lane)
+
+  AI_MARKETING_STUDIOS
+    MOVE → 🔴 AVOID urgency_scarcity  (40/100, launch_proxy)
+      why: saturation 100% (1 advertisers) · 1 launched ≤30d (100% of lane)
+      avoid: urgency_scarcity, novelty
+
+  AI_RELIABILITY_AND_RESCUE
+    MOVE → 🟡 WATCH authority  (51/100, launch_proxy)
+      why: saturation 22% (2 advertisers) · 1 launched ≤30d (50% of lane)
+      avoid: pain_point
+
+  AI_VIDEO_GENERATION
+    MOVE → ⚪ STABLE transformation  (26/100, observed)
+      why: saturation 50% (2 advertisers) · 1 new in 7d
+      avoid: pain_point
+
+  AUTO_INSURANCE
+    MOVE → ⚪ STABLE curiosity_gap  (30/100, saturation_only)
+      why: saturation 25% (1 advertisers)
+
+  DEBT_FINANCE
+    MOVE → ⚪ STABLE authority  (30/100, observed)
+      why: saturation 25% (1 advertisers) · 0 new in 7d
+
+  EXPAT_LANGUAGE
+    MOVE → 🟢 ENTER fear_loss  (53/100, observed)
+      why: saturation 14% (3 advertisers) · 2 new in 7d · adjacent to heating transformation (33% co-occurrence)
+      avoid: pain_point
+
+  FRACTIONAL_CTO
+    MOVE → 🟡 WATCH novelty  (60/100, launch_proxy)
+      why: saturation 50% (1 advertisers) · 1 launched ≤30d (100% of lane)
+
+  GEO_AEO_TECH_SEO_MAKERS
+    MOVE → 🟡 WATCH transformation  (40/100, observed)
+      why: saturation 43% (3 advertisers) · 3 new in 7d
+
+  HEALTH_SUPPLEMENTS
+    MOVE → ⚪ STABLE transformation  (0/100, launch_proxy)
+      why: saturation 100% (1 advertisers)
+
+  MEDICARE_ADVANTAGE_ENROLLMENT
+    MOVE → ⚪ STABLE social_proof  (38/100, observed)
+      why: saturation 20% (1 advertisers) · 1 new in 7d
+
+  PERSONAL_AI_COMPANIONS_ON_THE_GO
+    MOVE → 🟡 WATCH urgency_scarcity  (96/100, launch_proxy)
+      why: saturation 11% (1 advertisers) · 1 launched ≤30d (100% of lane) · adjacent to heating pain_point (100% co-occurrence)
+      avoid: pain_point
+
+  SOLAR
+    MOVE → ⚪ STABLE social_proof  (41/100, observed)
+      why: saturation 25% (2 advertisers) · 2 new in 7d
+      avoid: pain_point
+
+  WHATSAPP_AI_AGENTS
+    MOVE → 🟡 WATCH transformation  (72/100, launch_proxy)
+      why: saturation 20% (1 advertisers) · 1 launched ≤30d (100% of lane)
+      avoid: pain_point
+
+  ⌐ Atlas shifted — 5-tier LLM failover armed (Claude → OpenAI → Gemini → Grok → Groq); a single provider going dark can't stop the brief.
+
+ATLAS BRIEF DONE · 16 verticals · wrote data/brief.json + data/brief.md
+(node:2169488) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+  Telegram: Atlas daily brief sent ✓
+[radar-crm] expat_language/fear_loss → HTTP 200 deal=65042489093
+(node:2169499) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+══════ ATLAS CREATIVE CONCEPT · ai_automation · 2026-11-23 ══════
+  OPEN WINDOW: fear_loss (30/100, observed)
+  grounded in 1 real ads (Claude (claude-sonnet-4-6) via claude)
+
+  CONCEPT: The Tab Graveyard  [owns: fear_loss]
+  HOOK:    Every browser tab you never closed is a client you never signed.
+  HEAD:    Your AI Agency Died in Draft Mode
+  BODY:    The tools are set up. The niche is chosen. The plan is written somewhere in a Google Doc you haven't opened since March. Meanwhile, someone less qualified than you just landed their third retainer this month — using the exact automation stack collecting dust in your browser history.
+  SCENE:   A dark, cinematic close-up of a laptop screen at 2am glowing with 40+ open browser tabs — course pages, GHL dashboards, ChatGPT windows — all frozen and unfinished, while a competing agency's Stripe notification quietly lights up a phone in the foreground.
+  CTA:     Stop Watching. Start Closing.
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_automation]
+
+══════ ATLAS CREATIVE CONCEPT · ai_film_making_studios · 2026-11-23 ══════
+  OPEN WINDOW: curiosity_gap (60/100, launch_proxy)
+  grounded in 1 real ads (Claude (claude-sonnet-4-6) via claude)
+
+  CONCEPT: The Unseen Frame  [owns: curiosity]
+  HOOK:    Nobody is supposed to see how this scene was made.
+  HEAD:    AI Just Directed Something It Shouldn't Be Able To
+  BODY:    Somewhere between a prompt and a premiere, a new kind of filmmaker was born. What happens when you give a story to a machine that actually understands darkness?
+  SCENE:   A single director's chair sits in the center of a vast, pitch-black void — bathed in a narrow spotlight — while surrounding it, ghostly cinematic frames flicker in and out of existence mid-air, each showing a different genre: a monster's eye, a burning city, a weeping queen.
+  CTA:     See What It Created
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_film_making_studios]
+
+══════ ATLAS CREATIVE CONCEPT · ai_marketing_studios · 2026-11-23 ══════
+  OPEN WINDOW: urgency_scarcity (40/100, launch_proxy)
+  grounded in 1 real ads (Claude (claude-sonnet-4-6) via claude)
+
+  CONCEPT: Last Call Creative  [owns: urgency]
+  HOOK:    Your competitors are already running Black Friday ads. You're still staring at a blank screen.
+  HEAD:    One product photo. A full ad — in minutes.
+  BODY:    AI Marketing Studio turns a single image into scroll-stopping Black Friday creatives before the window closes. The brands moving now are the ones customers will remember.
+  SCENE:   A countdown clock overlaid on a glowing phone screen showing a polished product ad being generated in real time, surrounded by a dark studio backdrop with sparks of light suggesting speed and momentum.
+  CTA:     Create Before It's Too Late
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_marketing_studios]
+
+══════ ATLAS CREATIVE CONCEPT · ai_video_generation · 2026-11-23 ══════
+  OPEN WINDOW: transformation (26/100, observed)
+  grounded in 2 real ads (Claude (claude-sonnet-4-6) via claude)
+
+  CONCEPT: Raw to Real  [owns: empowerment]
+  HOOK:    You typed it. Now watch it breathe.
+  HEAD:    Your idea just became a video.
+  BODY:    Stop describing your vision to people who almost get it. Type what you see — AI video generation turns your words into moving, shareable footage in minutes.
+  SCENE:   A person's hands typing a single sentence on a laptop, and the screen splits — left side shows plain text, right side erupts into a cinematic video scene matching exactly what was typed, light spilling from the screen onto the creator's awestruck face.
+  CTA:     Start Creating Free
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_video_generation]
+
+══════ ATLAS CREATIVE CONCEPT · fractional_cto · 2026-11-23 ══════
+  OPEN WINDOW: novelty (60/100, launch_proxy)
+  grounded in 1 real ads (Claude (claude-sonnet-4-6) via claude)
+
+  CONCEPT: The Invisible Architect  [owns: curiosity]
+  HOOK:    Your competitor just shipped in 3 weeks. You've been 'almost ready' for 6 months.
+  HEAD:    What Does a Fractional CTO Actually Do?
+  BODY:    Most founders have never seen one in action — so here's the unsexy truth: they walk into your codebase, find the hidden landmines, and hand you a decision-ready roadmap before your next hire costs you a year of wrong direction.
+  SCENE:   A lone architect standing inside a glowing, semi-transparent blueprint of a skyscraper that is half-built, half-chaos — calmly marking a single critical load-bearing point with a red pin while everything around them floats in organized disorder.
+  CTA:     See How It Works
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[fractional_cto]
+
+══════ ATLAS CREATIVE CONCEPT · geo_aeo_tech_seo_makers · 2026-11-23 ══════
+  OPEN WINDOW: transformation (40/100, observed)
+  grounded in 3 real ads (Claude (claude-sonnet-4-6) via claude)
+
+  CONCEPT: Before The Algorithm Finds You  [owns: anticipation]
+  HOOK:    Your next customer already searched for you. Did they find you — or your competitor?
+  HEAD:    See Exactly Where Your Site Is Invisible
+  BODY:    In 60 seconds, get a plain-English breakdown of what's holding your site back from AI search, local SEO, and real buyers. No jargon. No agency pitch. Just your actual gaps — and what to fix first.
+  SCENE:   A small business owner at a sunlit desk sees two side-by-side phone screens — one showing a competitor ranked #1 in a Google map pack, the other showing their own site buried below the fold — their expression shifting from concern to quiet resolve as they reach toward the screen.
+  CTA:     Get My Free Site Score
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[geo_aeo_tech_seo_makers]
