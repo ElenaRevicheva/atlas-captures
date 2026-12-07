@@ -13358,3 +13358,333 @@ To https://github.com/ElenaRevicheva/atlas-captures.git
    64d4b52..c73a2b1  HEAD -> main
 backup pushed
 === 2026-11-30T14:33:53Z : done ===
+=== 2026-12-07T14:00:01Z UTC | 2026-12-07 Panama : start ===
+ATLAS CAPTURE · snapshot_date=2026-12-07 (Panama) · 9 verticals (expat_language, ai_augmented_product_building, ai_automation, ai_film_making_studios, ai_marketing_studios, ai_video_generation, fractional_cto, geo_aeo_tech_seo_makers, whatsapp_ai_agents) · 0 rows already today
+[bd-adlib] "learn spanish" US: 19 live, on-topic ads of 31 rows in 142 s
+  [expat_language] meta-adlib: 19 ads for "learn spanish"
+[bd-adlib] "move abroad spanish" US: 12 live, on-topic ads of 30 rows in 55 s
+  [expat_language] meta-adlib: 12 ads for "move abroad spanish"
+[bd-adlib] "spanish for expats" US: 5 live, on-topic ads of 31 rows in 202 s
+  [expat_language] meta-adlib: 5 ads for "spanish for expats"
+[bd-adlib] "relocation language" US: 7 live, on-topic ads of 24 rows in 222 s
+  [expat_language] meta-adlib: 7 ads for "relocation language"
+  [expat_language] google: 0 search ads
+  [expat_language] found=43 written=34 dupes=9
+[bd-adlib] "ai augmented product building" US: 0 live, on-topic ads of 4 rows in 44 s
+[bd-browser] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=ai%20augmented%20product%20building&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+[llm] Claude tripped circuit breaker (credit/billing) — skipping it for this process.
+[llm] Claude text failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+  [ai_augmented_product_building] meta-scrape: 2 ads for "ai augmented product building"
+  [ai_augmented_product_building] google: 0 search ads
+  [ai_augmented_product_building] found=2 written=2 dupes=0
+[bd-adlib] "ai automation agency" US: 22 live, on-topic ads of 30 rows in 273 s
+  [ai_automation] meta-adlib: 22 ads for "ai automation agency"
+  [ai_automation] google: 0 search ads
+  [ai_automation] found=22 written=9 dupes=13
+[bd-adlib] "ai film making studios" US: 12 live, on-topic ads of 30 rows in 46 s
+  [ai_film_making_studios] meta-adlib: 12 ads for "ai film making studios"
+  [ai_film_making_studios] google: 0 search ads
+  [ai_film_making_studios] found=12 written=5 dupes=7
+[bd-adlib] "ai marketing studios" US: 25 live, on-topic ads of 30 rows in 192 s
+  [ai_marketing_studios] meta-adlib: 25 ads for "ai marketing studios"
+  [ai_marketing_studios] google: 0 search ads
+  [ai_marketing_studios] found=25 written=15 dupes=10
+[bd-adlib] "ai video generation" US: 29 live, on-topic ads of 31 rows in 111 s
+  [ai_video_generation] meta-adlib: 29 ads for "ai video generation"
+  [ai_video_generation] google: 0 search ads
+  [ai_video_generation] found=29 written=22 dupes=7
+[bd-adlib] "fractional cto" US: 18 live, on-topic ads of 30 rows in 131 s
+  [fractional_cto] meta-adlib: 18 ads for "fractional cto"
+  [fractional_cto] google: 0 search ads
+  [fractional_cto] found=18 written=14 dupes=4
+[bd-adlib] "AI SEO" US: 29 live, on-topic ads of 31 rows in 121 s
+  [geo_aeo_tech_seo_makers] meta-adlib: 29 ads for "AI SEO"
+[bd-adlib] "compare GEO/AEO/Tech SEO makers" US: 0 live, on-topic ads of 1 rows in 282 s
+[bd-browser] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=compare%20GEO%2FAEO%2FTech%20SEO%20makers&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+[bd] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=compare%20GEO%2FAEO%2FTech%20SEO%20makers&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+  [geo_aeo_tech_seo_makers] meta "compare GEO/AEO/Tech SEO makers" attempt 1/1 — no usable HTML
+  [geo_aeo_tech_seo_makers] no HTML for meta "compare GEO/AEO/Tech SEO makers" after 1 attempts
+  [geo_aeo_tech_seo_makers] google: 0 search ads
+  [geo_aeo_tech_seo_makers] found=29 written=20 dupes=9
+[bd-adlib] "whatsapp ai agents" US: 9 live, on-topic ads of 31 rows in 71 s
+  [whatsapp_ai_agents] meta-adlib: 9 ads for "whatsapp ai agents"
+  [whatsapp_ai_agents] google: 0 search ads
+  [whatsapp_ai_agents] found=9 written=7 dupes=2
+ATLAS CAPTURE DONE · found=189 written=128 dupes=61 · jsonl=4146 rows (3714KB) · /home/ubuntu/whitespace/data/captures.jsonl
+(node:651597) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[llm] gemini embeddings 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn
+[llm] OpenAI embeddings quota exhausted (429): {
+    "error": {
+        "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+        "
+[llm] OpenAI embeddings quota exhausted — failing over to Gemini
+[classify] embeddings unavailable — lexical prototype-overlap fallback
+ATLAS CLASSIFY DONE · 4146 ads → 1350 angle/day cells · version=v1-lexical
+  dates: 2026-06-25, 2026-06-26, 2026-06-27, 2026-06-28, 2026-06-29, 2026-06-30, 2026-07-01, 2026-07-02, 2026-07-03, 2026-07-04, 2026-07-05, 2026-07-09, 2026-07-10, 2026-07-11, 2026-07-12, 2026-07-13, 2026-07-14, 2026-07-15, 2026-07-16, 2026-07-17, 2026-07-20, 2026-07-27, 2026-08-03, 2026-08-10, 2026-08-17, 2026-08-24, 2026-08-31, 2026-09-07, 2026-09-14, 2026-09-28, 2026-10-05, 2026-10-12, 2026-10-19, 2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-01, 2026-12-07
+  angle distribution: pain_point:1726 transformation:770 fear_loss:578 curiosity_gap:367 novelty:274 social_proof:239 authority:114 urgency_scarcity:78
+  sqlite: /home/ubuntu/whitespace/data/radar.sqlite
+
+══════ ATLAS DAILY BRIEF · 2026-12-07 ══════
+
+  AI_AUGMENTED_PRODUCT_BUILDING
+    MOVE → 🔴 AVOID authority  (40/100, launch_proxy)
+      why: saturation 100% (1 advertisers) · 1 launched ≤30d (100% of lane)
+      avoid: authority
+
+  AI_AUTOMATION
+    MOVE → 🟡 WATCH social_proof  (70/100, launch_proxy)
+      why: saturation 25% (1 advertisers) · 1 launched ≤30d (100% of lane)
+
+  AI_FILM_MAKING_STUDIOS
+    MOVE → ⚪ STABLE fear_loss  (20/100, observed)
+      why: saturation 50% (1 advertisers) · 0 new in 7d
+
+  AI_MARKETING_STUDIOS
+    MOVE → 🟡 WATCH fear_loss  (72/100, launch_proxy)
+      why: saturation 20% (1 advertisers) · 1 launched ≤30d (100% of lane)
+      avoid: pain_point, curiosity_gap
+
+  AI_RELIABILITY_AND_RESCUE
+    MOVE → 🟡 WATCH authority  (51/100, launch_proxy)
+      why: saturation 22% (2 advertisers) · 1 launched ≤30d (50% of lane)
+      avoid: pain_point
+
+  AI_VIDEO_GENERATION
+    MOVE → ⚪ STABLE fear_loss  (32/100, observed)
+      why: saturation 20% (1 advertisers) · 0 new in 7d
+      avoid: pain_point
+
+  AUTO_INSURANCE
+    MOVE → ⚪ STABLE curiosity_gap  (30/100, saturation_only)
+      why: saturation 25% (1 advertisers)
+
+  DEBT_FINANCE
+    MOVE → ⚪ STABLE authority  (30/100, observed)
+      why: saturation 25% (1 advertisers) · 0 new in 7d
+
+  EXPAT_LANGUAGE
+    MOVE → 🟡 WATCH novelty  (69/100, launch_proxy)
+      why: saturation 27% (3 advertisers) · 3 launched ≤30d (100% of lane)
+      avoid: fear_loss
+
+  FRACTIONAL_CTO
+    MOVE → ⚪ STABLE novelty  (20/100, observed)
+      why: saturation 50% (1 advertisers) · 0 new in 7d
+
+  GEO_AEO_TECH_SEO_MAKERS
+    MOVE → ⚪ STABLE fear_loss  (33/100, observed)
+      why: saturation 17% (1 advertisers) · 0 new in 7d
+
+  HEALTH_SUPPLEMENTS
+    MOVE → ⚪ STABLE transformation  (0/100, launch_proxy)
+      why: saturation 100% (1 advertisers)
+
+  MEDICARE_ADVANTAGE_ENROLLMENT
+    MOVE → ⚪ STABLE social_proof  (38/100, observed)
+      why: saturation 20% (1 advertisers) · 1 new in 7d
+
+  PERSONAL_AI_COMPANIONS_ON_THE_GO
+    MOVE → 🟡 WATCH urgency_scarcity  (96/100, launch_proxy)
+      why: saturation 11% (1 advertisers) · 1 launched ≤30d (100% of lane) · adjacent to heating pain_point (100% co-occurrence)
+      avoid: pain_point
+
+  SOLAR
+    MOVE → ⚪ STABLE social_proof  (41/100, observed)
+      why: saturation 25% (2 advertisers) · 2 new in 7d
+      avoid: pain_point
+
+  WHATSAPP_AI_AGENTS
+    MOVE → ⚪ STABLE novelty  (33/100, observed)
+      why: saturation 17% (1 advertisers) · 0 new in 7d
+      avoid: pain_point
+
+  ⌐ Atlas shifted — 5-tier LLM failover armed (Claude → OpenAI → Gemini → Grok → Groq); a single provider going dark can't stop the brief.
+
+ATLAS BRIEF DONE · 16 verticals · wrote data/brief.json + data/brief.md
+[radar-crm] no ENTER windows today — nothing to push (honest quiet)
+(node:651628) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+  Telegram: Atlas daily brief sent ✓
+(node:651639) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[llm] Claude tripped circuit breaker (credit/billing) — skipping it for this process.
+[llm] Claude text failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_augmented_product_building · 2026-12-07 ══════
+  OPEN WINDOW: authority (40/100, launch_proxy)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Expert Playbook Reveal  [owns: authority]
+  HOOK:    Industry leaders just unlocked the AI‑product blueprint—see it before your competitors do.
+  HEAD:    The AI Product Playbook Top Experts Swear By
+  BODY:    Join the on‑demand session where the world’s leading AI architects break down the exact frameworks powering the next wave of products. No fluff—just proven steps you can apply today.
+  SCENE:   A sleek, modern conference table bathed in cool blue light, holographic blueprints of AI workflows hovering above, with recognizable tech logos (Microsoft, Google, Amazon) subtly etched on the surface, and a confident expert in a crisp blazer gesturing toward the data.
+  CTA:     Watch Now
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_augmented_product_building]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_automation · 2026-12-07 ══════
+  OPEN WINDOW: social_proof (70/100, launch_proxy)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: 48‑Hour AI Agency Challenge  [owns: Confidence]
+  HOOK:    90% of agencies that tried our 48‑hour AI automation challenge are now booking double the clients.
+  HEAD:    Double Your Clients in 48 Hours with AI
+  BODY:    We let 30 agencies run our proven AI stack for two days. The results? More leads, less grunt work, and a waiting list of new clients.
+  SCENE:   A split‑screen visual: left side a frazzled agency founder buried in paperwork; right side the same founder relaxed, watching a glowing dashboard with rising client numbers and AI bots handling tasks.
+  CTA:     Start the 48‑Hour Challenge
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_automation]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_film_making_studios · 2026-12-07 ══════
+  OPEN WINDOW: fear_loss (20/100, observed)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Lost Script, Lost Dream  [owns: fear]
+  HOOK:    What if your masterpiece never sees the light because you wait for a studio?
+  HEAD:    Don’t Let Your Story Fade into the Drafts
+  BODY:    Every day you postpone, another script gathers dust. With IndieFilmForge’s 48‑hour sprint, turn your laptop script into a polished short that lands on festivals—no budget, no gatekeepers.
+  SCENE:   A solitary writer at a dimly lit desk watches pages swirl into a dark void, while a glowing film reel bursts forth from their laptop screen.
+  CTA:     Start Your Sprint
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_film_making_studios]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_marketing_studios · 2026-12-07 ══════
+  OPEN WINDOW: fear_loss (72/100, launch_proxy)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Budget Leak Detector  [owns: fear]
+  HOOK:    Every $1 you waste on mis‑targeted ads is a client you’ll never win back.
+  HEAD:    Stop the Silent Drain on Your Ad Spend
+  BODY:    A recent AI‑marketing benchmark shows 78% of studios bleed up to 25% of budget on poor targeting. Fix the leak before your next campaign burns out.
+  SCENE:   A sleek, futuristic control room where a glowing red valve labeled “Ad Spend” drips digital dollar symbols into a dark void, while a focused marketer reaches to slam the valve shut.
+  CTA:     Audit My Spend
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_marketing_studios]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_video_generation · 2026-12-07 ══════
+  OPEN WINDOW: fear_loss (32/100, observed)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Future Frame FOMO  [owns: fear_of_loss]
+  HOOK:    When your rivals launch a video in seconds, will your brand still be stuck in the editing room?
+  HEAD:    Don’t let your story fall behind the AI wave
+  BODY:    Every day you wait, competitors are publishing fresh, AI‑generated videos that capture attention. Unlock instant video creation now and keep your brand ahead of the curve.
+  SCENE:   A split‑screen hero visual: left side a stressed marketer surrounded by tangled timelines and dead‑end drafts; right side a sleek AI avatar projecting vibrant, finished video clips in a flash.
+  CTA:     Start Free Trial
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_video_generation]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · expat_language · 2026-12-07 ══════
+  OPEN WINDOW: novelty (69/100, launch_proxy)
+  grounded in 3 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Pocket‑Guide to Spanish  [owns: relief]
+  HOOK:    Your new life in Spain starts with a single chat—no Spanish needed.
+  HEAD:    Move to Spain, Speak Spanish Instantly via WhatsApp
+  BODY:    EspaLuz pairs AI tutoring with real‑time relocation help, so your family can settle, school, and shop without the language barrier. Start a free 15‑minute chat now.
+  SCENE:   A sunny balcony overlooking a Barcelona street; a multicultural family of four smiles while each holds a phone showing a bilingual WhatsApp conversation with speech bubbles in English and Spanish, a subtle map of Spain and the EspaLuz logo float nearby.
+  CTA:     Chat Now
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[expat_language]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · fractional_cto · 2026-12-07 ══════
+  OPEN WINDOW: novelty (20/100, observed)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Future‑Proof Blueprint  [owns: curiosity]
+  HOOK:    What if your code could outgrow your ambition?
+  HEAD:    Turn Technical Debt into a Growth Engine
+  BODY:    A Fractional CTO maps a scalable architecture so your MVP evolves without costly rewrites. Get a roadmap that lets you add features, not firewalls.
+  SCENE:   A sleek city skyline built from glowing code blocks, with a lone architect in a crisp blazer holding a luminous blueprint that lights up the expanding towers.
+  CTA:     Get Your Blueprint
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[fractional_cto]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · geo_aeo_tech_seo_makers · 2026-12-07 ══════
+  OPEN WINDOW: fear_loss (33/100, observed)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Invisible No More  [owns: fear_of_loss]
+  HOOK:    Every day your competitors steal the clicks you deserve.
+  HEAD:    Stop Losing Customers to Invisible Brands
+  BODY:    After 20+ years in fashion, I’ve watched stunning collections disappear because they’re hidden from Google, AI search, and organic discovery. Let’s make sure your brand is found before the next sale slips away.
+  SCENE:   A sleek fashion boutique fades into a dark, empty street while a glowing Google search overlay highlights a rival’s bright storefront stealing the spotlight.
+  CTA:     Get Seen Now
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[geo_aeo_tech_seo_makers]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · whatsapp_ai_agents · 2026-12-07 ══════
+  OPEN WINDOW: novelty (33/100, observed)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: WhatsApp Whisper  [owns: wonder]
+  HOOK:    Meet the AI that *talks* like your brand—right inside WhatsApp.
+  HEAD:    Your brand’s voice, now on autopilot in WhatsApp
+  BODY:    A single AI side‑kick learns your tone, answers FAQs, and frees your team for the conversations that matter. Try a live 1‑on‑1 demo and watch the magic happen.
+  SCENE:   A sleek, futuristic headset morphs into a glowing WhatsApp chat bubble that mirrors the brand’s logo and colors, while a relaxed support agent watches the AI reply in real time.
+  CTA:     Book My Demo
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[whatsapp_ai_agents]
