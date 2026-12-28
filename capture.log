@@ -14320,3 +14320,382 @@ ATLAS CONCEPT DONE · wrote data/concepts.json[geo_aeo_tech_seo_makers]
 
   → producer_brief written for Atuona (image_prompt + scene + caption)
 ATLAS CONCEPT DONE · wrote data/concepts.json[whatsapp_ai_agents]
+[main 92b2d32] snapshot 2026-12-21
+ 2 files changed, 412 insertions(+)
+To https://github.com/ElenaRevicheva/atlas-captures.git
+   ade96a7..92b2d32  HEAD -> main
+backup pushed
+=== 2026-12-21T14:34:26Z : done ===
+=== 2026-12-28T14:00:01Z UTC | 2026-12-28 Panama : start ===
+ATLAS CAPTURE · snapshot_date=2026-12-28 (Panama) · 9 verticals (expat_language, ai_augmented_product_building, ai_automation, ai_film_making_studios, ai_marketing_studios, ai_video_generation, fractional_cto, geo_aeo_tech_seo_makers, whatsapp_ai_agents) · 0 rows already today
+[bd-adlib] "learn spanish" US: 18 live, on-topic ads of 31 rows in 122 s
+  [expat_language] meta-adlib: 18 ads for "learn spanish"
+[bd-adlib] "move abroad spanish" US: 16 live, on-topic ads of 30 rows in 91 s
+  [expat_language] meta-adlib: 16 ads for "move abroad spanish"
+[bd-adlib] "spanish for expats" US: 2 live, on-topic ads of 31 rows in 91 s
+  [expat_language] meta-adlib: 2 ads for "spanish for expats"
+[bd-adlib] "relocation language" US: 10 live, on-topic ads of 30 rows in 52 s
+  [expat_language] meta-adlib: 10 ads for "relocation language"
+  [expat_language] google: 0 search ads
+  [expat_language] google-transparency: wiseinsllc.com → 0 Google ads · 0 verified advertiser(s)
+  [expat_language] found=46 written=38 dupes=8
+[bd-adlib] "ai augmented product building" US: 0 live, on-topic ads of 2 rows in 52 s
+[bd-browser] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=ai%20augmented%20product%20building&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+[bd] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=ai%20augmented%20product%20building&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+  [ai_augmented_product_building] meta "ai augmented product building" attempt 1/1 — no usable HTML
+  [ai_augmented_product_building] no HTML for meta "ai augmented product building" after 1 attempts
+  [ai_augmented_product_building] google: 0 search ads
+  [ai_augmented_product_building] google-transparency: no advertiser website in this week's Meta ads
+  [ai_augmented_product_building] found=0 written=0 dupes=0
+[bd-adlib] "ai automation agency" US: 24 live, on-topic ads of 30 rows in 202 s
+  [ai_automation] meta-adlib: 24 ads for "ai automation agency"
+  [ai_automation] google: 0 search ads
+  [ai_automation] google-transparency: scale-certified.com → 0 Google ads · 0 verified advertiser(s)
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=go.speakhyve.io&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+  [ai_automation] google-transparency: go.speakhyve.io → 0 Google ads · 0 verified advertiser(s)
+  [ai_automation] found=24 written=8 dupes=16
+[bd-adlib] "ai film making studios" US: 3 live, on-topic ads of 30 rows in 152 s
+  [ai_film_making_studios] meta-adlib: 3 ads for "ai film making studios"
+  [ai_film_making_studios] google: 0 search ads
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=luma.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=luma.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=luma.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+  [ai_film_making_studios] google-transparency: luma.com did not load
+  [ai_film_making_studios] found=3 written=3 dupes=0
+[bd-adlib] "ai marketing studios" US: 19 live, on-topic ads of 30 rows in 121 s
+  [ai_marketing_studios] meta-adlib: 19 ads for "ai marketing studios"
+  [ai_marketing_studios] google: 0 search ads
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=go.swatchfour.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+  [ai_marketing_studios] google-transparency: go.swatchfour.com → 0 Google ads · 0 verified advertiser(s)
+  [ai_marketing_studios] found=19 written=13 dupes=6
+[bd-adlib] "ai video generation" US: 29 live, on-topic ads of 31 rows in 65 s
+  [ai_video_generation] meta-adlib: 29 ads for "ai video generation"
+  [ai_video_generation] google: 0 search ads
+  [ai_video_generation] google-transparency: fortune.com → ~700 Google ads · 3 verified advertiser(s)
+  [ai_video_generation] google-transparency: go.tryrivanta.com → 0 Google ads · 0 verified advertiser(s)
+  [ai_video_generation] found=29 written=21 dupes=8
+[bd-adlib] "fractional cto" US: 16 live, on-topic ads of 30 rows in 43 s
+  [fractional_cto] meta-adlib: 16 ads for "fractional cto"
+  [fractional_cto] google: 0 search ads
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=go.ctox.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=go.ctox.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+  [fractional_cto] google-transparency: go.ctox.com → 0 Google ads · 0 verified advertiser(s)
+  [fractional_cto] google-transparency: digitalvisor.com → 0 Google ads · 0 verified advertiser(s)
+  [fractional_cto] found=16 written=10 dupes=6
+[bd-adlib] "AI SEO" US: no rows after 24 s (null)
+[llm] Claude tripped circuit breaker (credit/billing) — skipping it for this process.
+[llm] Claude text failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+  [geo_aeo_tech_seo_makers] meta-scrape: 28 ads for "AI SEO"
+[bd-adlib] "compare GEO/AEO/Tech SEO makers" US: 0 live, on-topic ads of 1 rows in 312 s
+[bd-browser] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=compare%20GEO%2FAEO%2FTech%20SEO%20makers&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+[bd] https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=US&media_type=all&q=compare%20GEO%2FAEO%2FTech%20SEO%20makers&search_type=keyword_unordered → empty body: Forbidden: Access to this site is restricted on the selected network type due to compliance policies. Please try switching to a different ne
+  [geo_aeo_tech_seo_makers] meta "compare GEO/AEO/Tech SEO makers" attempt 1/1 — no usable HTML
+  [geo_aeo_tech_seo_makers] no HTML for meta "compare GEO/AEO/Tech SEO makers" after 1 attempts
+  [geo_aeo_tech_seo_makers] google: 0 search ads
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=yoast.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=yoast.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=yoast.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+  [geo_aeo_tech_seo_makers] google-transparency: yoast.com did not load
+  [geo_aeo_tech_seo_makers] google-transparency: hostinger.com → ~3K Google ads · 2 verified advertiser(s)
+  [geo_aeo_tech_seo_makers] found=28 written=25 dupes=3
+[bd-adlib] "whatsapp ai agents" US: 8 live, on-topic ads of 31 rows in 142 s
+  [whatsapp_ai_agents] meta-adlib: 8 ads for "whatsapp ai agents"
+  [whatsapp_ai_agents] google: 0 search ads
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=botsailor.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=botsailor.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=botsailor.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+  [whatsapp_ai_agents] google-transparency: botsailor.com did not load
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=whatchimp.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=whatchimp.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+[bd-browser-api] fetch error https://adstransparency.google.com/?region=US&domain=whatchimp.com&hl=en: Protocol error (Page.navigate): Unexpected Status 502 (no_peer) (no_peers). Learn more: https://docs.brightdata.com/products/scraping-browser/error-codes#proxy-errors
+  [whatsapp_ai_agents] google-transparency: whatchimp.com did not load
+  [whatsapp_ai_agents] found=8 written=7 dupes=1
+RETRY PASS · 1 vertical(s) wrote 0 today: ai_augmented_product_building
+[bd-adlib] "ai augmented product building" US: 0 live, on-topic ads of 2 rows in 18 s
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+  [ai_augmented_product_building] meta-scrape: 2 ads for "ai augmented product building"
+  [ai_augmented_product_building] google: 0 search ads
+  [ai_augmented_product_building] google-transparency: blog.artstorefronts.com → 0 Google ads · 0 verified advertiser(s)
+  [ai_augmented_product_building] retry found=2 written=2 dupes=0
+ATLAS CAPTURE DONE · found=175 written=127 dupes=48 · jsonl=4489 rows (4152KB) · /home/ubuntu/whitespace/data/captures.jsonl
+(node:2763654) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[llm] gemini embeddings 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and bill
+[llm] OpenAI embeddings quota exhausted (429): {
+    "error": {
+        "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.",
+        "
+[llm] OpenAI embeddings quota exhausted — failing over to Gemini
+[classify] embeddings unavailable — lexical prototype-overlap fallback
+ATLAS CLASSIFY DONE · 4489 ads → 1449 angle/day cells · version=v1-lexical
+  dates: 2026-06-25, 2026-06-26, 2026-06-27, 2026-06-28, 2026-06-29, 2026-06-30, 2026-07-01, 2026-07-02, 2026-07-03, 2026-07-04, 2026-07-05, 2026-07-09, 2026-07-10, 2026-07-11, 2026-07-12, 2026-07-13, 2026-07-14, 2026-07-15, 2026-07-16, 2026-07-17, 2026-07-20, 2026-07-27, 2026-08-03, 2026-08-10, 2026-08-17, 2026-08-24, 2026-08-31, 2026-09-07, 2026-09-14, 2026-09-28, 2026-10-05, 2026-10-12, 2026-10-19, 2026-10-26, 2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30, 2026-12-01, 2026-12-07, 2026-12-14, 2026-12-21, 2026-12-28
+  angle distribution: pain_point:1857 transformation:837 fear_loss:620 curiosity_gap:421 novelty:298 social_proof:252 authority:126 urgency_scarcity:78
+  sqlite: /home/ubuntu/whitespace/data/radar.sqlite
+
+══════ ATLAS DAILY BRIEF · 2026-12-28 ══════
+
+  AI_AUGMENTED_PRODUCT_BUILDING
+    MOVE → 🔴 AVOID fear_loss  (40/100, launch_proxy)
+      why: saturation 100% (1 advertisers) · 1 launched ≤30d (100% of lane)
+      avoid: fear_loss
+
+  AI_AUTOMATION
+    MOVE → ⚪ STABLE curiosity_gap  (22/100, observed)
+      why: saturation 60% (3 advertisers) · 1 new in 7d
+
+  AI_FILM_MAKING_STUDIOS
+    MOVE → ⚪ STABLE pain_point  (6/100, observed)
+      why: saturation 100% (2 advertisers) · 1 new in 7d
+
+  AI_MARKETING_STUDIOS
+    MOVE → ⚪ STABLE social_proof  (30/100, observed)
+      why: saturation 25% (1 advertisers) · 0 new in 7d
+
+  AI_RELIABILITY_AND_RESCUE
+    MOVE → 🟡 WATCH authority  (51/100, launch_proxy)
+      why: saturation 22% (2 advertisers) · 1 launched ≤30d (50% of lane)
+      avoid: pain_point
+
+  AI_VIDEO_GENERATION
+    MOVE → 🟢 ENTER transformation  (37/100, observed)
+      why: saturation 33% (2 advertisers) · 0 new in 7d · adjacent to heating fear_loss (50% co-occurrence)
+      avoid: pain_point, fear_loss
+
+  AUTO_INSURANCE
+    MOVE → ⚪ STABLE curiosity_gap  (30/100, saturation_only)
+      why: saturation 25% (1 advertisers)
+
+  DEBT_FINANCE
+    MOVE → ⚪ STABLE authority  (30/100, observed)
+      why: saturation 25% (1 advertisers) · 0 new in 7d
+
+  EXPAT_LANGUAGE
+    MOVE → ⚪ STABLE curiosity_gap  (39/100, observed)
+      why: saturation 29% (4 advertisers) · 1 new in 7d · adjacent to heating fear_loss (25% co-occurrence)
+      avoid: pain_point
+
+  FRACTIONAL_CTO
+    MOVE → ⚪ STABLE transformation  (40/100, observed)
+      why: saturation 50% (1 advertisers) · 0 new in 7d · adjacent to heating fear_loss (100% co-occurrence)
+      avoid: pain_point, fear_loss
+
+  GEO_AEO_TECH_SEO_MAKERS
+    MOVE → 🟡 WATCH social_proof  (50/100, observed)
+      why: saturation 57% (4 advertisers) · 4 new in 7d · adjacent to heating transformation (50% co-occurrence)
+      avoid: transformation, pain_point
+
+  HEALTH_SUPPLEMENTS
+    MOVE → ⚪ STABLE transformation  (0/100, launch_proxy)
+      why: saturation 100% (1 advertisers)
+
+  MEDICARE_ADVANTAGE_ENROLLMENT
+    MOVE → ⚪ STABLE social_proof  (38/100, observed)
+      why: saturation 20% (1 advertisers) · 1 new in 7d
+
+  PERSONAL_AI_COMPANIONS_ON_THE_GO
+    MOVE → 🟡 WATCH urgency_scarcity  (96/100, launch_proxy)
+      why: saturation 11% (1 advertisers) · 1 launched ≤30d (100% of lane) · adjacent to heating pain_point (100% co-occurrence)
+      avoid: pain_point
+
+  SOLAR
+    MOVE → ⚪ STABLE social_proof  (41/100, observed)
+      why: saturation 25% (2 advertisers) · 2 new in 7d
+      avoid: pain_point
+
+  WHATSAPP_AI_AGENTS
+    MOVE → ⚪ STABLE transformation  (52/100, observed)
+      why: saturation 33% (1 advertisers) · 1 new in 7d · adjacent to heating pain_point (100% co-occurrence)
+      avoid: pain_point
+
+  ⌐ Atlas shifted — 5-tier LLM failover armed (Claude → OpenAI → Gemini → Grok → Groq); a single provider going dark can't stop the brief.
+
+ATLAS BRIEF DONE · 16 verticals · wrote data/brief.json + data/brief.md
+(node:2763685) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+  Telegram: Atlas daily brief sent ✓
+[radar-crm] ai_video_generation/transformation → HTTP 200 deal=70308146574
+(node:2763696) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+[llm] Claude tripped circuit breaker (credit/billing) — skipping it for this process.
+[llm] Claude text failed: 400 {"type":"error","error":{"type":"invalid_request_error","message":"Your credit balance is too low to access the Anthropic API. Please go
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_augmented_product_building · 2026-12-28 ══════
+  OPEN WINDOW: fear_loss (40/100, launch_proxy)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: AI Edge or Else  [owns: fear_loss]
+  HOOK:    Every day you wait, a competitor steals your customers with AI.
+  HEAD:    Don’t Let AI‑Powered Rivals Swipe Your Sales
+  BODY:    While you’re still building manually, others are scaling with AI‑augmented tools that cut development time by 70%. Stay ahead or watch your market share slip away.
+  SCENE:   A split‑screen hero visual: left side a stressed founder tangled in code sheets, right side a sleek AI dashboard glowing with rising graphs and a relaxed team celebrating.
+  CTA:     Start Free Trial
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_augmented_product_building]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_automation · 2026-12-28 ══════
+  OPEN WINDOW: curiosity_gap (22/100, observed)
+  grounded in 3 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: The Silent Switch  [owns: curiosity]
+  HOOK:    What the top AI automation agencies won’t tell you about the 3‑minute switch that slashes setup costs.
+  HEAD:    The 3‑Minute AI Switch Agencies Hide
+  BODY:    Discover the exact workflow tweak that lets you launch a HubSpot‑style funnel for under $100—no consultants, no months of onboarding. Grab the free step‑by‑step guide before they block it.
+  SCENE:   A frustrated marketer dramatically tears a $10K invoice in half while a sleek laptop screen displays a glowing 3‑step flowchart labeled “Instant AI Funnel”.
+  CTA:     Get the Free Guide
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_automation]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_film_making_studios · 2026-12-28 ══════
+  OPEN WINDOW: pain_point (6/100, observed)
+  grounded in 3 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Color Your Faith  [owns: inspiration]
+  HOOK:    Your stories deserve more color—let AI paint them in vibrant faith.
+  HEAD:    Turn Low‑Saturation Scripts into Cinematic Masterpieces
+  BODY:    Join the only AI filmmaking hub built for Muslim creators. Learn proven tools, tap a supportive community, and launch your first short film in weeks.
+  SCENE:   A young Muslim filmmaker sits in a dimly lit room, staring at a blank storyboard; as they click ‘Generate’, the screen erupts into rich, saturated colors showing a vivid Islamic short film coming to life.
+  CTA:     Start Creating
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_film_making_studios]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_marketing_studios · 2026-12-28 ══════
+  OPEN WINDOW: social_proof (30/100, observed)
+  grounded in 1 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Print Pros Who Thrive  [owns: Trust]
+  HOOK:    Over 1,200 print & sign shops already doubled their leads with AI‑powered marketing.
+  HEAD:    Join the 1,200+ Print Shops Growing Faster
+  BODY:    Our AI studio delivers video, SEO, and a dedicated CRM that turns browsers into repeat customers—just like it did for these thriving shops.
+  SCENE:   A confident shop owner stands in a bright print shop, laptop open to a rising sales graph, while satisfied customers pick up vibrant printed banners and vehicle wraps.
+  CTA:     See the Results
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_marketing_studios]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · ai_video_generation · 2026-12-28 ══════
+  OPEN WINDOW: transformation (37/100, observed) · adjacent to heating fear_loss
+  grounded in 5 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Storycraft Catalyst  [owns: Empowerment]
+  HOOK:    Turn the story you’ve been dreaming about into a living video—today.
+  HEAD:    Your imagination, now in motion
+  BODY:    From a notebook sketch to a cinematic scene in minutes. Our AI video generator lets anyone bring ideas to life without a film crew.
+  SCENE:   A person sits at a sun‑lit kitchen table, notebook open, as the handwritten pages dissolve into vibrant, moving video scenes that swirl around them.
+  CTA:     Start Creating
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[ai_video_generation]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · expat_language · 2026-12-28 ══════
+  OPEN WINDOW: curiosity_gap (39/100, observed) · adjacent to heating fear_loss
+  grounded in 6 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: The First‑Phrase Fix  [owns: curiosity]
+  HOOK:    What’s the ONE Spanish phrase that stops you from freezing the moment you step off the plane?
+  HEAD:    The phrase expats wish they'd known before landing
+  BODY:    Every family that arrives in a Spanish‑speaking country hits the same awkward moment. Unlock the secret phrase that instantly boosts confidence – and get a free demo of EspaLuz’s AI tutor on WhatsApp/Telegram.
+  SCENE:   A nervous family exiting a bustling airport terminal, the parents clutching a suitcase while their child looks at a street sign; a glowing speech bubble shows the magic phrase, and a phone in the foreground displays an active WhatsApp chat with EspaLuz offering a quick lesson.
+  CTA:     Learn the phrase
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[expat_language]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · fractional_cto · 2026-12-28 ══════
+  OPEN WINDOW: transformation (40/100, observed) · adjacent to heating fear_loss
+  grounded in 4 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: Leverage Leap  [owns: empowerment]
+  HOOK:    Turn your senior engineering mastery into multi‑company impact—and $10K+ retainers per month.
+  HEAD:    From Senior Engineer to Multi‑Company CTO Partner
+  BODY:    You’ve built systems at scale, solved problems most never see. Now apply that leverage across several fast‑growing companies and earn retainers that match your expertise—without the endless hustle.
+  SCENE:   A confident senior engineer stands in a sleek, dimly lit control room, arms crossed, with holographic screens around them each displaying a different startup logo and a glowing bridge linking the engineer to each company.
+  CTA:     Start the Leap
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[fractional_cto]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · geo_aeo_tech_seo_makers · 2026-12-28 ══════
+  OPEN WINDOW: social_proof (50/100, observed) · adjacent to heating transformation
+  grounded in 6 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: SEO Success Club  [owns: validation]
+  HOOK:    4,732 marketers already boosted rankings with our AI—are you next?
+  HEAD:    Join the 4,732 who rank higher
+  BODY:    Our AI‑powered SEO platform has helped thousands cut research time and climb Google. See real results from real users, no hype, just data.
+  SCENE:   A sleek laptop screen shows a live dashboard with rising rank graphs, while a diverse group of marketers high‑five in a modern office, each with a badge displaying their # of ranking wins.
+  CTA:     See the proof
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[geo_aeo_tech_seo_makers]
+[llm] Gemini 402: {
+  "error": {
+    "code": 402,
+    "message": "Your prepayment credits are depleted. Please go to AI Studio at https://
+
+══════ ATLAS CREATIVE CONCEPT · whatsapp_ai_agents · 2026-12-28 ══════
+  OPEN WINDOW: transformation (52/100, observed) · adjacent to heating pain_point
+  grounded in 5 real ads (OpenAI (gpt-4o-mini) via groq)
+
+  CONCEPT: WhatsApp Business Evolution  [owns: Empowerment]
+  HOOK:    Turn every chat into a revenue‑generating assistant—without writing code.
+  HEAD:    Your Brand’s Own AI Chatforce on WhatsApp
+  BODY:    Launch a white‑label WhatsApp AI agent in minutes, automate sales, support, and follow‑ups, and keep the profit margin yours. No developers, no servers—just your brand, amplified.
+  SCENE:   A modern entrepreneur watches a sleek dashboard transform into a glowing WhatsApp bubble wearing a superhero cape, while animated sales graphs climb behind it.
+  CTA:     Start Free Trial
+  MUTATIONS: 3 hook variants for A/B testing
+
+  → producer_brief written for Atuona (image_prompt + scene + caption)
+ATLAS CONCEPT DONE · wrote data/concepts.json[whatsapp_ai_agents]
